@@ -12,3 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05a0eb9ebba752b4691e6a7b313368f2, type: 3}
   m_Name: PuntajeAltoNivel3
   m_EditorClassIdentifier: 
+  puntaje: 0
+  puntajeAlto: 1500
